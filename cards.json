@@ -3295,6 +3295,30 @@
     "Kyky": "Tätä EI voi pelata vastustajan vuorolla.\\13\\(wow!) Kun tämä tulee kentälle, kaikki pelaajat valitsevat yhden vastustajan olennon. Valitut olennot uhrataan."
   },
   {
+    "Nimi": "Paha Kurki",
+    "Setti": "Raha.jpg",
+    "Aika": "Raha.jpg",
+    "Max": "4",
+    "Laji": "Demoni/Eläin",
+    "Level": "13",
+    "Maksu": "2",
+    "Isku": "16",
+    "Tekija": "Ilmari Piira",
+    "Kyky": "Lento Tuuri ei toimi, kun tämä on kentällä. Kun kutsut tämän, katso pakkasi 4 päällimäistä korttia. Voit paljastaa niistä yhden vastakohta kortin ja laittaa sen käteesi. Loput pakan pohjalle."
+  },
+  {
+    "Nimi": "Ahmattimöngertäjä",
+    "Setti": "Raha.jpg",
+    "Aika": "Raha.jpg",
+    "Max": "4",
+    "Laji": "Demoni/Mutantti",
+    "Level": "33",
+    "Maksu": "3",
+    "Isku": "20",
+    "Tekija": "Pietu Mäkipää",
+    "Kyky": "Kun tämä tulee kentälle, voit möngertää haluamasi määrän mönginäisiäsi. Jokaisesta joka möngersi tee 15 vahinkoa jaettuna haluamiisi kohteisiin. Kun tämä tuhoutuu, se möngertää."
+  },
+  {
     "Nimi": "Denning",
     "Setti": "Raha.jpg",
     "Aika": "Raha.jpg",
@@ -3308,12 +3332,14 @@
     "Kyky": "Osamaksu 1:\\13\\Kaikki pelaajat uhraavat olennon. Tämän osamaksua voi maksaa vain yhden kerrallaan (Myöskin esim Deflaatio elementaalilla) ja vain jos sinulla on olento kentällä. Kun kutsut tämän, kutsu Hilbert ja Helvetin Kana."
   },
   {
-    "Nimi": "DemoniReserved",
+    "Nimi": "Pandoran Pavut",
     "Setti": "Raha.jpg",
     "Aika": "Raha.jpg",
-    "Laji": "Demoni",
-    "Maksu": "X",
-    "Kyky": ""
+    "Max": "1",
+    "Laji": "Pysyvä Demoni Loitsu",
+    "Maksu": "10",
+    "Tekija": "Akseli Valta",
+    "Kyky": "Vuorosi lopussa, jos sinulla ei ole demoni olentoa kentällä, uhraa tämä. Kun joku pelaa demoni olennon, palauta elämiksesi 300, sitten kaikki pelaajat sekoittavat hautausmaan, kentän ja käden pakkaansa."
   },
   {
     "Nimi": "Metsä Ruhtinas-Paavo",
@@ -3393,12 +3419,40 @@
     "Kyky": ""
   },
   {
-    "Nimi": "Osamaksu10Reserved",
+    "Nimi": "Ruokamöngertäjä",
     "Setti": "Raha.jpg",
     "Aika": "Raha.jpg",
+    "Max": "4",
+    "Laji": "Eläin/Mutantti",
+    "Level": "15",
+    "Maksu": "2",
+    "Isku": "22",
+    "Tekija": "Pietu Mäkipää & Anton Paavola",
+    "Kyky": "Kun olentosi hyökkää, saat +10 elämää. Kun olento möngertää, saat +10 elämää. @: Syö olentosi, se möngertää."
+  },
+  {
+    "Nimi": "Työläismöngertäjä",
+    "Setti": "Raha.jpg",
+    "Aika": "Raha.jpg",
+    "Max": "4",
+    "Laji": "Eläin/Mutantti",
+    "Level": "28",
+    "Maksu": "3",
+    "Isku": "35",
+    "Tekija": "Pietu Mäkipää",
+    "Kyky": "Kun tämä tulee kentälle, voit möngertää olennollasi. Jos möngersit, nosta kortti ja saat 2 ylimääräistä kutsumispistettä. Kun tämä tuhoutuu, se möngertää."
+  },
+  {
+    "Nimi": "Megamöngertäjä",
+    "Setti": "Raha.jpg",
+    "Aika": "Raha.jpg",
+    "Max": "1",
     "Laji": "Eläin",
-    "Maksu": "X",
-    "Kyky": ""
+    "Level": "99",
+    "Maksu": "10",
+    "Isku": "93",
+    "Tekija": "Pietu Mäkipää",
+    "Kyky": "Osamaksu 2: Nosta kortti, sekoita hautausmaaltasi kaikki kortit takaisin pakkaan ja vastustaja laittaa pakan 2 päällimmäistä korttia hautausmaalle. Kun tämä tulee kentälle, laske montako korttia vastustajalla on enemmän kortteja hautausmaalla kuin sinulla.\\13\\5+ : Tätä ei voida torjua \\13\\ 10+ : Luo vuorosi alussa 2 mönginäistä \\13\\ 20+ : Voitat pelin"
   },
   {
     "Nimi": "Asukas Yhdistys",
@@ -3472,12 +3526,41 @@
     "Kyky": "Tämä maksaa 3 vähemmän, jos vastustajan kentällä olevien korttien yhteismaksu on 6+ enemmän kuin sinun. Kun vastustajalta kuolee olento, sen sijaan se menee kadotukseen ja saat 33 elämäpistettä. (Edes Tuuri ei auta)"
   },
   {
-    "Nimi": "Reverse",
+    "Nimi": "Buusus",
     "Setti": "Raha.jpg",
     "Aika": "Raha.jpg",
+    "Max": "5",
     "Laji": "Enkeli",
-    "Maksu": "X",
-    "Kyky": ""
+    "Level": "0",
+    "Maksu": "0",
+    "Isku": "30",
+    "Tekija": "Anton Paavola",
+    "Kyky": "Kun tämä tulee kentälle, tuhoa kaikki muut olentosi. Kun olento tulee kentällesi, tuhoa se."
+  },
+  {
+    "Nimi": "Uhrilammas",
+    "Setti": "Raha.jpg",
+    "Aika": "Raha.jpg",
+    "Max": "5",
+    "Laji": "Enkeli/Eläin",
+    "Level": "1",
+    "Maksu": "1",
+    "Isku": "40",
+    "Tekija": "Anton Paavola",
+    "Kyky": "Tämä ei tee vahinkoa. Jos tämä tuhoutuu omalle efektillesi, laske montako Uhrilammasta on hautausmaallasi ja kutsu niin mones vitsaus."
+  },
+  {
+    "Nimi": "Riivaajamöngertäjä",
+    "Setti": "Raha.jpg",
+    "Aika": "Raha.jpg",
+    "Max": "3",
+    "Laji": "Enkeli/Demoni",
+    "Level": "67",
+    "Maksu": "5",
+    "Isku": "35",
+    "Tekija": "Pietu Mäkipää",
+    "Tokens": "Mönginäinen",
+    "Kyky": "Kun tämä tulee kentälle, voit möngertää yhdellä olennollasi. Jos möngersit, ota haltuusi yksi vastustajan olento. Jos et möngertänyt, kutsu 2 Mönginäistä Kun tämä tuhoutuu, se möngertää."
   },
   {
     "Nimi": "Aamunkoittaja",
@@ -3577,6 +3660,30 @@
     "Kyky": "Aina kun saat 5+ elämää, vastustaja menettää tämän iskun verran elämää."
   },
   {
+    "Nimi": "Vielä Möngertää",
+    "Setti": "Raha.jpg",
+    "Aika": "Raha.jpg",
+    "Max": "4",
+    "Laji": "Epäkuollut/Silmä",
+    "Level": "33",
+    "Maksu": "3",
+    "Isku": "33",
+    "Tekija": "Akseli Valta",
+    "Kyky": "@HOPT: Jos tämä on hautausmaalla, palauta olento, jonka nimessä on Möngertä omistajan käteen ja kutsu tämä ilmaiseksi hautausmaaltasi kentälle täpissä. @HOPT Täppää tämä: Anna olennolle -60 iskuun."
+  },
+  {
+    "Nimi": "Kuninkaan Möngertää",
+    "Setti": "Raha.jpg",
+    "Aika": "Raha.jpg",
+    "Max": "2",
+    "Laji": "Epäkuollut/Silmä",
+    "Level": "99",
+    "Maksu": "9",
+    "Isku": "99",
+    "Tekija": "Akseli Valta",
+    "Kyky": "HOPT Untäppää 3 möngertä korttia: Tämän maksu halpenee korttien maksujen verran. Pelaa tämä kädestä tai haudasta halvennetulla hinnalla. Ylilyönti(x2) @HOPT: Täppää olento."
+  },
+  {
     "Nimi": "Wendigo Sijoittaja",
     "Setti": "Raha.jpg",
     "Aika": "Raha.jpg",
@@ -3673,6 +3780,18 @@
     "Kyky": "Kun kutsut tämän, menetät 4 käyttämätöntä kutsumispistettä. Vastustajalla on +1 kutsumispiste. Jos pelissä on olento, jonka nimessä on rosvo, tämä tulee haudasta kentälle."
   },
   {
+    "Nimi": "Kivibaarin Sijoittaja",
+    "Setti": "Raha.jpg",
+    "Aika": "Raha.jpg",
+    "Max": "4",
+    "Laji": "Ihminen/Eläin",
+    "Level": "10",
+    "Maksu": "3",
+    "Isku": "30",
+    "Tekija": "Pietu Mäkipää",
+    "Kyky": "Kun kutsut tämän, kutsu Kela. Vuorosi alussa, jos sinulla on Kela, kutsu olentojesi määrän verran Toimeentulotukihakemuspäätöksiä.,,,,,"
+  },
+  {
     "Nimi": "Metsän Valloittajat Ja Kivibaarin Sankarit",
     "Setti": "Raha.jpg",
     "Aika": "Raha.jpg",
@@ -3745,12 +3864,16 @@
     "Kyky": "Pelin alussa jos tämä on pakassasi sinun pitää pyytää vastustajaa leikkaamaan pakkasi. Jos et tee niin häviät pelin. \\13\\\\13\\Jos vastustaja leikkaa pakkasi saat etsiä tämän kentälle.\\13\\\\13\\Jos vastustaja ei leikkaa pakkaasi voit näyttää tämän ja valita aloituskätesi. Tuuri +2"
   },
   {
-    "Nimi": "Reserved",
+    "Nimi": "Möngervö",
     "Setti": "Raha.jpg",
     "Aika": "Raha.jpg",
-    "Laji": "Mutantti",
-    "Maksu": "X",
-    "Kyky": ""
+    "Max": "4",
+    "Laji": "Mutantti/Eläin",
+    "Level": "22",
+    "Maksu": "2",
+    "Isku": "22",
+    "Tekija": "Pietu Mäkipää",
+    "Kyky": "Kun olentosi ovat möngertöneet ainakin 3 kertaa vuorollasi, kaikki olentosi voivat hyökätä ilman rajoituksia ja niitä ei voi torjua. Kun tämä tuhoutuu, se möngertää."
   },
   {
     "Nimi": "The One Who PUKES",
@@ -3763,6 +3886,18 @@
     "Isku": "46",
     "Tekija": "Anton Paavola",
     "Kyky": "Vuorosi lopussa, heitä noppaa jokaista olentoa hautausmaalla kohti. Pistä omistajien kentälle kaikki olennot, joiden kohdalla heitit 4-6. Lopuksi heitä noppaa, jos heitit 4-6, tuhoa tämä."
+  },
+  {
+    "Nimi": "Rekrymöngertäjä",
+    "Setti": "Raha.jpg",
+    "Aika": "Raha.jpg",
+    "Max": "4",
+    "Laji": "Mutantti/Kone",
+    "Level": "18",
+    "Maksu": "2",
+    "Isku": "20",
+    "Tekija": "Pietu Mäkipää",
+    "Kyky": "Kun tämä tulee kentälle, katso pakan 3 päällimmäistä korttia. Valitse niistä yksi kortti ja laita se käteesi tai kutsu niistä yksi olento kentälle. Jos kutsuit olennon, se möngertää. Kun tämä tuhoutuu, se möngertää."
   },
   {
     "Nimi": "Suur Tonttu",
@@ -3838,12 +3973,28 @@
     "Kyky": "Kun kutsut tämän, kutsu 3 Ankeriasta."
   },
   {
-    "Nimi": "Reserved",
+    "Nimi": "Emämöngertäjä",
     "Setti": "Raha.jpg",
     "Aika": "Raha.jpg",
-    "Laji": "Kasvi",
-    "Maksu": "X",
-    "Kyky": ""
+    "Max": "5",
+    "Laji": "Kasvi/Ötökkä",
+    "Level": "9",
+    "Maksu": "1",
+    "Isku": "5",
+    "Tekija": "Pietu Mäkipää",
+    "Kyky": "Kun pelaat olennon, kutsu mönginäinen. Tämä aktivoituu vain kerran vuorossa. Kun olento möngertää, kutsu mönginäinen. Tämä aktivoituu vain kerran vuorossa. Kun tämä tuhoutuu, se möngertää."
+  },
+  {
+    "Nimi": "Lahomöngertäjä",
+    "Setti": "Raha.jpg",
+    "Aika": "Raha.jpg",
+    "Max": "4",
+    "Laji": "Kasvi/Mutantti",
+    "Level": "26",
+    "Maksu": "3",
+    "Isku": "24",
+    "Tekija": "Pietu Mäkipää",
+    "Kyky": "Kun tämä tulee kentälle, voit möngertää olennollasi. Jos möngersit, tuhoa vastustajalta 3 tai alle maksuinen kortti. Kun tämä tuhoutuu, se möngertää."
   },
   {
     "Nimi": "Norsu Kasvizombi",
@@ -3935,14 +4086,6 @@
     "Kyky": "Vuorosi alussa voit: \\13\\\\13\\ Nostaa kaksi korttia.\\13\\ Laittaa lamaannutuspisteen 1-2 olennolle.\\13\\ Saada +60 elämää."
   },
   {
-    "Nimi": "Reserved",
-    "Setti": "Raha.jpg",
-    "Aika": "Raha.jpg",
-    "Laji": "Kone",
-    "Maksu": "X",
-    "Kyky": ""
-  },
-  {
     "Nimi": "Mustekalan Kone Kello",
     "Setti": "Raha.jpg",
     "Aika": "Raha.jpg",
@@ -3953,6 +4096,31 @@
     "Isku": "100",
     "Tekija": "Ilmari Piira",
     "Kyky": "Kun kutsut tämän, laita tälle 2 lamaannutuspistettä. Tämä saa -40 iskuun, jokaisesta pisteestä tällä. Vuorosi alussa, voit laittaa tälle lamaannutuspisteitä. Jos tämä jäi eloon, vedä kortti jokaisesta lamaannutuspisteestä jonka laitoit."
+  },
+  {
+    "Nimi": "Kolmivaihe Moottori",
+    "Setti": "Raha.jpg",
+    "Aika": "Raha.jpg",
+    "Max": "4",
+    "Laji": "Kone/Sähkö",
+    "Level": "120",
+    "Maksu": "3",
+    "Isku": "120",
+    "Tekija": "Akseli Valta",
+    "Alaviiva": "Kolmivaihe_moottori_nimi.jpg",
+    "Kyky": ""
+  },
+  {
+    "Nimi": "Runnojamöngertäjä",
+    "Setti": "Raha.jpg",
+    "Aika": "Raha.jpg",
+    "Max": "3",
+    "Laji": "Kone/Mutantti",
+    "Level": "66",
+    "Maksu": "6",
+    "Isku": "66",
+    "Tekija": "Pietu Mäkipää",
+    "Kyky": "Maksun lisäksi voit möngertää 0-2 olennolla. Jokainen halventaa tämän maksua kahdella. Kun tämä tulee kentälle, se hyökkää olentoon, jos mahdollista. Kun tämä tuhoutuu, se möngertää."
   },
   {
     "Nimi": "Galaktinen Haarukka",
@@ -3968,12 +4136,14 @@
     "Kyky": "Osamaksu Tähän ei tehoa loitsut. Kun tämä tulee kentälle vastustaja menettää jokaisen olentosi iskun verran elämää."
   },
   {
-    "Nimi": "KoneFree",
+    "Nimi": "Rautasydän",
     "Setti": "Raha.jpg",
     "Aika": "Raha.jpg",
-    "Laji": "Kone",
-    "Maksu": "X",
-    "Kyky": ""
+    "Max": "2",
+    "Laji": "Pysyvä Kone Loitsu",
+    "Maksu": "9",
+    "Tekija": "Anton Paavola",
+    "Kyky": "Vuorosi lopussa, jos sinulla ei ole kone olentoa kentällä, uhraa tämä. Tuhoutumaton Et voi menettää elämää."
   },
   {
     "Nimi": "Anti-Magia Virus",
@@ -4037,12 +4207,41 @@
     "Kyky": "Vuorollasi voit maksaa valitsemaasi osamaksuun 2 ilmaiseksi."
   },
   {
-    "Nimi": "Reverse",
+    "Nimi": "Sähköemmentaali",
     "Setti": "Raha.jpg",
     "Aika": "Raha.jpg",
-    "Laji": "Sähkö",
-    "Maksu": "X",
-    "Kyky": ""
+    "Max": "4",
+    "Laji": "Sähkö (vastakohta)",
+    "Level": "10",
+    "Maksu": "3",
+    "Isku": "28",
+    "Tekija": "Ilmari Piira",
+    "Kyky": "Kun kutsut tämän, tuhoa ei-sähkö olento. Se kutsutaan takaisin ensi vuorosi alussa."
+  },
+  {
+    "Nimi": "Hapsumöngertäjä",
+    "Setti": "Raha.jpg",
+    "Aika": "Raha.jpg",
+    "Max": "4",
+    "Laji": "Sähkö/Mutantti",
+    "Level": "7",
+    "Maksu": "1",
+    "Isku": "28",
+    "Tekija": "Pietu Mäkipää",
+    "Tokens": "Mönginäinen",
+    "Kyky": "Kun tämä tulee kentälle se möngertää takaisin pakkaasi. Kutsu 2 mönginäistä. Valitse yksi olentosi. Se möngertää."
+  },
+  {
+    "Nimi": "Purkausmöngertäjä",
+    "Setti": "Raha.jpg",
+    "Aika": "Raha.jpg",
+    "Max": "4",
+    "Laji": "Sähkö/Mutantti",
+    "Level": "24",
+    "Maksu": "2",
+    "Isku": "24",
+    "Tekija": "Pietu Mäkipää",
+    "Kyky": "Kun tämä tulee kentälle, tee 30 vahinkoa haluamaasi kohteeseen. Valitse sitten yksi olentosi. Se möngertää. Kun tämä tuhoutuu, se möngertää."
   },
   {
     "Nimi": "Deflaatio Elementaali",
@@ -4114,12 +4313,16 @@
     "Kyky": "Kaikki muut olennot tulevat kentälle täpättyinä."
   },
   {
-    "Nimi": "Reserved",
+    "Nimi": "Silmä Kuiskaaja",
     "Setti": "Raha.jpg",
     "Aika": "Raha.jpg",
+    "Max": "3",
     "Laji": "Silmä",
-    "Maksu": "X",
-    "Kyky": ""
+    "Level": "67",
+    "Maksu": "6",
+    "Isku": "33",
+    "Tekija": "Misa Kiiski & Anton Paavola",
+    "Kyky": "Kun kutsut tämän, voit kutsua kädestäsi ilmaiseksi silmä olennon."
   },
   {
     "Nimi": "Liikkumaton Metsäsilmä",
@@ -4134,12 +4337,40 @@
     "Kyky": "Kun tämä taistelee, taistelua ei tapahdu ja kaikki paitsi taistelevat olennot vaihtavat omistajiaan."
   },
   {
-    "Nimi": "Osamaksu10Free",
+    "Nimi": "Möngertäjän Silmä",
     "Setti": "Raha.jpg",
     "Aika": "Raha.jpg",
+    "Max": "3",
+    "Laji": "Silmä/Mutantti",
+    "Level": "33",
+    "Maksu": "3",
+    "Isku": "33",
+    "Tekija": "Akseli Valta",
+    "Kyky": "HOPT: kun kutsut tämän, etsi pakastasi kortti, jonka nimessä on Möngertä ja pistä se käteesi. Olennot, joiden nimessä on Möngertä untäppääntyvät vuorosi lopussa."
+  },
+  {
+    "Nimi": "Möngertäjä Häkki",
+    "Setti": "Raha.jpg",
+    "Aika": "Raha.jpg",
+    "Max": "4",
+    "Laji": "Silmä/Ötökkä",
+    "Level": "33",
+    "Maksu": "3",
+    "Isku": "33",
+    "Tekija": "Akseli Valta",
+    "Kyky": "HOPT: Palauta kortti, jonka nimessä möngertä kentältä pakan päälle ja kutsu tämä ilmaiseksi täpättynä. @HOPT Täppää tämä: Nosta kortti."
+  },
+  {
+    "Nimi": "Silmä10",
+    "Setti": "Raha.jpg",
+    "Aika": "Raha.jpg",
+    "Max": "1",
     "Laji": "Silmä",
-    "Maksu": "X",
-    "Kyky": ""
+    "Level": "96",
+    "Maksu": "10",
+    "Isku": "10",
+    "Tekija": "Anton Paavola",
+    "Kyky": "Tällä on aluksi 10 silmää auki. Osamaksu 1: Tämä sulkee silmän ja menetät 10 elämää. (Paitsi jos tämä kutsuuntuu) Kun kutsut tämän, pelaa yhtä monta kuolemaa kuin tällä on silmiä auki."
   },
   {
     "Nimi": "Piilolinssi",
@@ -4225,6 +4456,30 @@
     "Kyky": "Kun kutsut tämän, nosta 8 korttia."
   },
   {
+    "Nimi": "Vihainen Asiakas",
+    "Setti": "Raha.jpg",
+    "Aika": "Raha.jpg",
+    "Max": "5",
+    "Laji": "Tuli/Ihminen",
+    "Level": "100",
+    "Maksu": "1",
+    "Isku": "0",
+    "Tekija": "Miika Somersalo & Anton Paavola",
+    "Kyky": "Kun joku lopettaa vuoronsa ilman pelaamatta korttia, HEI! Tämä saa rage-pisteen. Tämä saa +20 iskuun jokaisesta rage-pisteestä tällä ja pystyy hyökkäämään+torjumaan niin monta kertaa kuin tässä on rage-pisteitä."
+  },
+  {
+    "Nimi": "Mana Golemi",
+    "Setti": "Raha.jpg",
+    "Aika": "Raha.jpg",
+    "Max": "3",
+    "Laji": "Tuli",
+    "Level": "75",
+    "Maksu": "5",
+    "Isku": "60",
+    "Tekija": "Misa Kiiski & Anton Paavola",
+    "Kyky": "Kun joku pelaa loitsun, vastustaja menettää 30 elämää."
+  },
+  {
     "Nimi": "Mestari Tulimaagi",
     "Setti": "Raha.jpg",
     "Aika": "Raha.jpg",
@@ -4308,12 +4563,40 @@
     "Kyky": "Kun tämä hyökkää, saat yhden ylimääräisen kutsumispisteen ja laske kutsumisnopan numeroa yhdellä."
   },
   {
-    "Nimi": "Reverse",
+    "Nimi": "Mieshai",
     "Setti": "Raha.jpg",
     "Aika": "Raha.jpg",
+    "Max": "3",
+    "Laji": "Vesi/Mutantti (vastakohta)",
+    "Level": "57",
+    "Maksu": "5",
+    "Isku": "54",
+    "Tekija": "Ilmari Piira",
+    "Kyky": "Kun kutsut tämän, kutsu 30 tai alle iskuinen olento hautausmaaltasi kentälle. Siitä tulee tuhoutumaton."
+  },
+  {
+    "Nimi": "Kierrätysmöngertäjä",
+    "Setti": "Raha.jpg",
+    "Aika": "Raha.jpg",
+    "Max": "4",
+    "Laji": "Vesi/Mutantti",
+    "Level": "20",
+    "Maksu": "2",
+    "Isku": "11",
+    "Tekija": "Pietu Mäkipää",
+    "Kyky": "Kun olentosi möngertää, kaikki olentosi saavat +10 iskuun. Kun tämä tuhoutuu, se möngertää."
+  },
+  {
+    "Nimi": "Iku-Turso",
+    "Setti": "Raha.jpg",
+    "Aika": "Raha.jpg",
+    "Max": "1",
     "Laji": "Vesi",
-    "Maksu": "X",
-    "Kyky": ""
+    "Level": "99",
+    "Maksu": "10",
+    "Isku": "111",
+    "Tekija": "Anton Paavola",
+    "Kyky": "Kun tämä tulee kentälle, peli siirtyy Iku-Turson ulottuvuuteen ikuisiksi ajoiksi. (Vuorosi lopussa etsi olento, jonka nimessä Turso pakastasi tai hautausmaaltasi kentälle) Muut Tursosi ovat tuhoutumattomia."
   },
   {
     "Nimi": "Bermudan Verottaja",
@@ -4389,29 +4672,64 @@
     "Kyky": "Kun kutsut tämän, voit möngertää jollain toisella olennollasi. Kun olentosi möngertää, vedä kortti. Kun tämä tuhoutuu, se möngertää."
   },
   {
-    "Nimi": "Reserved",
+    "Nimi": "Sirkka-Liisa",
     "Setti": "Raha.jpg",
     "Aika": "Raha.jpg",
-    "Laji": "Ötökkä",
-    "Maksu": "X",
+    "Max": "4",
+    "Laji": "Ötökkä/Ihminen",
+    "Level": "72",
+    "Maksu": "4",
+    "Isku": "36",
     "Tekija": "Anton Paavola",
-    "Kyky": ""
+    "Kyky": "Lento voi hyökätä untäpättyihin olentoihin. Kun tämä hyökkää ensimmäisen kerran vuorollasi olentoon, untäppää tämä."
   },
   {
-    "Nimi": "Reverse",
+    "Nimi": "Sirkka Rukoilija",
     "Setti": "Raha.jpg",
     "Aika": "Raha.jpg",
-    "Laji": "Ötökkä",
-    "Maksu": "X",
-    "Kyky": ""
+    "Max": "4",
+    "Laji": "Ötökkä (vastakohta)",
+    "Level": "28",
+    "Maksu": "4",
+    "Isku": "42",
+    "Tekija": "Ilmari Piira",
+    "Kyky": "@: Uhraa ei-ötökkä, joku saa -22 iskuun seuraavan vuorosi alkuun asti."
   },
   {
-    "Nimi": "Osamaksu10Reserved",
+    "Nimi": "Hyppien Möngertää",
     "Setti": "Raha.jpg",
     "Aika": "Raha.jpg",
-    "Laji": "Ötökkä",
-    "Maksu": "X",
-    "Kyky": ""
+    "Max": "4",
+    "Laji": "Ötökkä/Silmä",
+    "Level": "33",
+    "Maksu": "3",
+    "Isku": "33",
+    "Tekija": "Akseli Valta",
+    "Kyky": "HOPT: Kun nostat tämän tai pistät tämän käteesi, kutsu tämä ilmaiseksi täpättynä. HOPT & Kun kutsut, etsi pakastasi kortti, jonka nimessä on möngertä ja pistä se hautausmaalle."
+  },
+  {
+    "Nimi": "Sikijämöngertäjä",
+    "Setti": "Raha.jpg",
+    "Aika": "Raha.jpg",
+    "Max": "4",
+    "Laji": "Ötökkä/Eläin",
+    "Level": "12",
+    "Maksu": "2",
+    "Isku": "31",
+    "Tekija": "Pietu Mäkipää",
+    "Kyky": "Kun tämä tulee kentälle, se möngertää ja kutsu 2 mönginäistä ja nosta kortti."
+  },
+  {
+    "Nimi": "Herra Kärpänen",
+    "Setti": "Raha.jpg",
+    "Aika": "Raha.jpg",
+    "Max": "1",
+    "Laji": "Ötökkä/Ihminen",
+    "Level": "94",
+    "Maksu": "10",
+    "Isku": "10",
+    "Tekija": "Anton Paavola",
+    "Kyky": "Osamaksu X: \\13\\ Paljasta pakkasi X päällimmäistä korttia. Voit pelata ilmaiseksi kaikki ötökkä, ihminen ja eläin olennot, joidan maksu on pienempi kuin X. Lento"
   },
   {
     "Nimi": "Mikrokosmoksen Voima",
@@ -4588,7 +4906,7 @@
     "Maksu": "1",
     "Tekija": "Eliel Ingervo",
     "Tokens": "Mini Kala",
-    "Kyky": "Kutsu Mini Kala. Vedä kortti."
+    "Kyky": "Kutsu Mini Kala. Nosta kortti."
   },
   {
     "Nimi": "E-Päivä",
@@ -4601,56 +4919,168 @@
     "Kyky": "Molemmat pelaajat paljastavat pakastaan kortin. Jos se on olento, se tulee kentälle. Tämä toistuu kunnes toinen pelaaja ei paljasta olentoa. Viimeinen olento jää pöydälle, muut möngertävät takaisin."
   },
   {
-    "Nimi": "Reserved",
+    "Nimi": "Onki",
     "Setti": "Raha.jpg",
     "Aika": "Raha.jpg",
+    "Max": "4",
+    "Laji": "Loitsu",
+    "Maksu": "3",
+    "Tekija": "Eliel Ingervo",
+    "Tokens": "Kala",
+    "Kyky": "Kutsu Kala. Nosta kortti. Vesi olentosi saavat +10 iskuun."
+  },
+  {
+    "Nimi": "Super Onki",
+    "Setti": "Raha.jpg",
+    "Aika": "Raha.jpg",
+    "Max": "3",
+    "Laji": "Loitsu",
+    "Maksu": "5",
+    "Tekija": "Eliel Ingervo",
+    "Tokens": "Super Kala,Mini Kala",
+    "Kyky": "Osamaksu Kutsu Super Kala. Nosta 2 korttia."
+  },
+  {
+    "Nimi": "Mega Onki",
+    "Setti": "Raha.jpg",
+    "Aika": "Raha.jpg",
+    "Max": "3",
+    "Laji": "Loitsu",
+    "Maksu": "7",
+    "Tekija": "Eliel Ingervo",
+    "Tokens": "Mega Kala,Mini Kala",
+    "Kyky": "Tämä maksa 1 vähemmän jokaisesta vesi olennosta kentälläsi. Kutsu Mega Kala. Nosta 2 korttia."
+  },
+  {
+    "Nimi": "Giga Onki",
+    "Setti": "Raha.jpg",
+    "Aika": "Raha.jpg",
+    "Max": "2",
+    "Laji": "Loitsu",
+    "Maksu": "9",
+    "Tekija": "Eliel Ingervo",
+    "Tokens": "Giga Kala,Mini Kala",
+    "Kyky": "Tämä maksaa kalleimman vesi olentosi maksun verran vähemmän. Kutsu Giga Kala. Nosta 3 korttia."
+  },
+  {
+    "Nimi": "Massamöngerrys",
+    "Setti": "Raha.jpg",
+    "Aika": "Raha.jpg",
+    "Max": "4",
+    "Laji": "Loitsu",
+    "Maksu": "3",
+    "Tekija": "Pietu Mäkipää",
+    "Kyky": "Laita kädestäsi haluamasi määrä olentoja kentälle. Ne kaikki tuhoutuvat ja möngertävät. Nosta kortti jokaisesta, joka möngersi."
+  },
+  {
+    "Nimi": "Lahottava Möngerrys",
+    "Setti": "Raha.jpg",
+    "Aika": "Raha.jpg",
+    "Max": "4",
+    "Laji": "Loitsu",
+    "Maksu": "2",
+    "Tekija": "Pietu Mäkipää",
+    "Kyky": "Möngerrä olennollasi. Jos möngersit, tuhoa vastustajalta 4 tai alle maksuinen kortti."
+  },
+  {
+    "Nimi": "Elämä",
+    "Setti": "Raha.jpg",
+    "Aika": "Raha.jpg",
+    "Max": "4",
+    "Laji": "Loitsu (vastakohta)",
+    "Maksu": "4",
+    "Tekija": "Anton Paavola",
+    "Kyky": "Pistä olento hautausmaaltasi kentälle. Vastustaja saa olennon iskun verran elämää."
+  },
+  {
+    "Nimi": "Sekasotku",
+    "Setti": "Raha.jpg",
+    "Aika": "Raha.jpg",
+    "Max": "4",
+    "Laji": "Loitsu",
+    "Maksu": "3",
+    "Tekija": "Ilmari Piira",
+    "Kyky": "Kaikki sekoittavat pakkansa, paljastavat pakan päällimmäisen kortin ja pelaavat sen ilmaiseksi. (pakko) Saat valita peli järjestyksen."
+  },
+  {
+    "Nimi": "Möngertää",
+    "Setti": "Raha.jpg",
+    "Aika": "Raha.jpg",
+    "Max": "4",
+    "Laji": "Loitsu",
+    "Maksu": "3",
+    "Tekija": "Akseli Valta & Anton Paavola",
+    "Kyky": "HOPT: Menetä 33 elämää ja valitse 2: \\13\\\\13\\ Möngerrä \\13\\Etsi pakastä möngertä kortti käteesi \\13\\Saat 3 kutsumispistettä\\13\\Täppää olento Loppu pelin ajan voit pelata vain kortteja, joiden nimessä on möngertä."
+  },
+  {
+    "Nimi": "Oranki Osoitus",
+    "Setti": "Raha.jpg",
+    "Aika": "Raha.jpg",
+    "Max": "4",
+    "Laji": "Loitsu",
+    "Maksu": "2",
+    "Tekija": "Ilmari Piira",
+    "Kyky": "Osoita korttia. \\13\\\\13\\Kentällä: Palauta se\\13\\Pakan päällä: Vedä se\\13\\Haudassa: Kadota se\\13\\Kädessä: Möngerrä se Tämä kortti lasketaan eläin olennoksi kaikkialla."
+  },
+  {
+    "Nimi": "Oranki Rieha",
+    "Setti": "Raha.jpg",
+    "Aika": "Raha.jpg",
+    "Max": "5",
+    "Laji": "Loitsu",
+    "Maksu": "0",
+    "Tekija": "Ilmari Piira",
+    "Kyky": "Laita osamaksuun Kiven Viskaus, paitsi jos vastusta vaihtaa sen Banaanitertuksi. Tämä kortti lasketaan eläin olennoksi kaikkialla."
+  },
+  {
+    "Nimi": "Sienisato",
+    "Setti": "Raha.jpg",
+    "Aika": "Raha.jpg",
+    "Max": "3",
+    "Laji": "Loitsu",
+    "Maksu": "6",
+    "Tekija": "Akseli Valta",
+    "Kyky": "Tämän voi pelata vastustajan vuorolla 3:lla kutsumispistellä, jos hän on pelannut enemmän kuin yhden olennon tällä vuorolla. Tuhoa kaikki olennot. Kaikki pelaajat saavat tuhottujen olentojen verran sieniä."
+  },
+  {
+    "Nimi": "Abstrakti konsepti",
+    "Setti": "Raha.jpg",
+    "Aika": "Raha.jpg",
+    "Max": "5",
     "Laji": "Loitsu",
     "Maksu": "X",
-    "Kyky": ""
+    "Tekija": "TK",
+    "Kyky": "Osamaksu Tuhoa X tai alle maksuinen kortti, jos se ei ymmärrä abstraktia konseptia. (Vain ihmiset, tontut ja norsut ymmärtävät) Etsi pakasta konkreettinen kortti käteesi."
   },
   {
-    "Nimi": "Reserved",
+    "Nimi": "Konkreettinen Kortti",
     "Setti": "Raha.jpg",
     "Aika": "Raha.jpg",
+    "Max": "5",
     "Laji": "Loitsu",
-    "Maksu": "X",
-    "Kyky": ""
+    "Maksu": "0",
+    "Tekija": "TK",
+    "Kyky": "Nosta kortti. Vastustaja saa +100 elämää."
   },
   {
-    "Nimi": "Reserved",
+    "Nimi": "Yhteinen Osamaksu",
     "Setti": "Raha.jpg",
     "Aika": "Raha.jpg",
+    "Max": "4",
     "Laji": "Loitsu",
-    "Kyky": ""
+    "Maksu": "4",
+    "Tekija": "TK",
+    "Kyky": "Osamaksu Vastustaja menettää seuraavan vuoronsa alussa yhtä monta kutsumispistettä, kun maksoit tästä kortista tällä vuorolla +1."
   },
   {
-    "Nimi": "Free",
+    "Nimi": "Alepan Ryöstö Puukko",
     "Setti": "Raha.jpg",
     "Aika": "Raha.jpg",
+    "Max": "4",
     "Laji": "Loitsu",
-    "Kyky": ""
-  },
-  {
-    "Nimi": "Free",
-    "Setti": "Raha.jpg",
-    "Aika": "Raha.jpg",
-    "Laji": "Loitsu",
-    "Kyky": ""
-  },
-  {
-    "Nimi": "Free",
-    "Setti": "Raha.jpg",
-    "Aika": "Raha.jpg",
-    "Laji": "Loitsu",
-    "Kyky": ""
-  },
-  {
-    "Nimi": "Free",
-    "Setti": "Raha.jpg",
-    "Aika": "Raha.jpg",
-    "Laji": "Loitsu",
-    "Maksu": "X",
-    "Kyky": ""
+    "Maksu": "4",
+    "Tekija": "Miika Somersalo",
+    "Kyky": "Anna olennolle +30 iskuun. Ota vastustajalta random käsikortti omaan käteesi."
   },
   {
     "Nimi": "TropicalIsland",
@@ -4724,15 +5154,60 @@
     "Maksu": "10",
     "Tekija": "Akseli Valta",
     "Alaviiva": "Talviuni_nimi.jpg",
+    "Tokens": "Uninen Karhu",
     "Kyky": "Kun pelaat tämän, täppää kaikki olennot. Aina kun joku kutsuu olennon se täppäytyy. Täpätyillä olennoilla ei ole kykyjä ja niitä ei pysty untäppäämään. Vuorosi alussa jos tämä on ollut kentällä 2 vuoroa, uhraa tämä ja kutsu Uninen Karhu."
   },
   {
-    "Nimi": "Free",
+    "Nimi": "Möngertäjäreikä",
     "Setti": "Raha.jpg",
     "Aika": "Raha.jpg",
+    "Max": "4",
     "Laji": "Pysyvä Loitsu",
-    "Maksu": "X",
-    "Kyky": ""
+    "Maksu": "2",
+    "Tekija": "Pietu Mäkipää",
+    "Kyky": "Kun tämä tulee kentälle, voit möngertää olennollasi. Aina kun olento möngertää, nosta kortti."
+  },
+  {
+    "Nimi": "Möngertäjämaja",
+    "Setti": "Raha.jpg",
+    "Aika": "Raha.jpg",
+    "Max": "5",
+    "Laji": "Pysyvä Loitsu",
+    "Maksu": "1",
+    "Tekija": "Pietu Mäkipää",
+    "Kyky": "Kun pelaat olennon, kutsu mönginäinen. Se möngertää."
+  },
+  {
+    "Nimi": "Inflaatio",
+    "Setti": "Raha.jpg",
+    "Aika": "Raha.jpg",
+    "Max": "4",
+    "Laji": "Pysyvä Loitsu",
+    "Maksu": "3",
+    "Tekija": "Miika Somersalo",
+    "Kyky": "Kortit, jotka maksavat 0-5 saavat +1 maksuun. Kortit, jotka maksavat 6-10 saavat +2 maksuun."
+  },
+  {
+    "Nimi": "Kivibaarin Sohva",
+    "Setti": "Raha.jpg",
+    "Aika": "Raha.jpg",
+    "Max": "5",
+    "Laji": "Pysyvä Loitsu",
+    "Maksu": "1",
+    "Tekija": "Rasmus Laitila",
+    "Kyky": "Kerran vuorossa voit asettaa olentosi kentältä tämän alle. \\13\\\\13\\ Vuorosi lopussa, saat +10 elämää jokaisesta olennosta tämän alla. \\13\\\\13\\ Jos olento nimeltä Poliisi on kentällä, palauta kaikki olennot tämän alta kentälle. (Ne eivät voi hyökätä tai torjua vuoroon)"
+  },
+  {
+    "Nimi": "Joku",
+    "Setti": "Raha.jpg",
+    "Aika": "Raha.jpg",
+    "Max": "13",
+    "Laji": "Pysyvä Loitsu Olento",
+    "Level": "13",
+    "Maksu": "3",
+    "Isku": "31",
+    "Tekija": "Anton Paavola",
+    "Kyky": "Kun kutsut tämän, valitse laji. Tämä on valitsemaasi lajia. Extra elämä (Ensimmäisen kerran kun tämä olisi tuhoutumassa, tämä ei tuhoudukkaan ja saat vaihtaa tämän lajin.) Sinulla voi olla 13 Jokua pakassa."
   },
   {
     "Nimi": "Näyttelijä",
@@ -4811,5 +5286,41 @@
     "Isku": "333",
     "Tekija": "Akseli Valta",
     "Kyky": "Ylilyönti Hyökätessä täppää kaikki vastustajan olennot."
+  },
+  {
+    "Nimi": "Super Kala",
+    "Setti": "Raha.jpg",
+    "Aika": "Raha.jpg",
+    "Laji": "Vesi",
+    "Level": "7",
+    "Maksu": "*",
+    "Isku": "30",
+    "Tekija": "Eliel Ingervo",
+    "Tokens": "Mini Kala",
+    "Kyky": "@ Uhraa tämä: Kutsu Mini Kala ja saat 3 ylimääräistä kutsumispistettä, jotka voi käyttää vain vesi olentojen kutsumiseen."
+  },
+  {
+    "Nimi": "Mega Kala",
+    "Setti": "Raha.jpg",
+    "Aika": "Raha.jpg",
+    "Laji": "Vesi",
+    "Level": "9",
+    "Maksu": "*",
+    "Isku": "50",
+    "Tekija": "Eliel Ingervo",
+    "Tokens": "Mini Kala",
+    "Kyky": "Kun tämä tuhoutuu, kutsu 3 Mini Kalaa."
+  },
+  {
+    "Nimi": "Giga Kala",
+    "Setti": "Raha.jpg",
+    "Aika": "Raha.jpg",
+    "Laji": "Vesi",
+    "Level": "11",
+    "Maksu": "*",
+    "Isku": "70",
+    "Tekija": "Eliel Ingervo",
+    "Tokens": "Mini Kala",
+    "Kyky": "Vuorosi lopussa, untäppää tämä. Kun tämä hyökkää tai torjuu, kutsu Mini Kala."
   }
 ]
